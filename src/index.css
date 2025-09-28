@@ -51,6 +51,13 @@
 
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    --transition-3d: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    
+    /* 3D Effect Variables */
+    --glow-primary: 0 0 40px hsl(221 83% 53% / 0.3);
+    --glow-accent: 0 0 60px hsl(262 52% 47% / 0.4);
+    --shadow-3d: 0 20px 40px -12px hsl(221 83% 53% / 0.25);
+    --shadow-elevated: 0 25px 50px -12px hsl(0 0% 0% / 0.25);
 
     --radius: 0.5rem;
 

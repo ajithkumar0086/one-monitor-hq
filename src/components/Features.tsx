@@ -50,21 +50,29 @@ export const Features = () => {
 
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {features.map((feature, index) => (
-            <Card key={index} className="relative overflow-hidden border-0 bg-gradient-card shadow-md hover:shadow-lg transition-all duration-300 group">
+            <Card 
+              key={index} 
+              className="relative overflow-hidden border-0 bg-gradient-card shadow-lg hover:shadow-elevated transition-all duration-500 group transform-gpu hover:scale-105 hover:rotate-1 animate-slide-up"
+              style={{animationDelay: `${index * 100}ms`}}
+            >
               <CardHeader className="space-y-4">
-                <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-primary text-white shadow-lg group-hover:scale-110 transition-transform duration-300">
-                  <feature.icon className="h-6 w-6" />
+                <div className="inline-flex h-14 w-14 items-center justify-center rounded-xl bg-gradient-primary text-white shadow-glow group-hover:shadow-glow-accent group-hover:scale-125 group-hover:rotate-12 transition-all duration-500 transform-gpu">
+                  <feature.icon className="h-7 w-7" />
                 </div>
-                <CardTitle className="text-xl">{feature.title}</CardTitle>
+                <CardTitle className="text-xl group-hover:text-primary transition-colors duration-300">{feature.title}</CardTitle>
               </CardHeader>
               <CardContent>
-                <CardDescription className="text-base leading-relaxed">
+                <CardDescription className="text-base leading-relaxed group-hover:text-foreground/80 transition-colors duration-300">
                   {feature.description}
                 </CardDescription>
               </CardContent>
               
-              {/* Subtle gradient overlay on hover */}
-              <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300"></div>
+              {/* Enhanced 3D overlay effects */}
+              <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-500"></div>
+              <div className="absolute -inset-1 bg-gradient-to-r from-primary via-accent to-primary opacity-0 group-hover:opacity-20 blur-xl transition-all duration-500 -z-10"></div>
+              
+              {/* Corner accent */}
+              <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-bl from-accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
             </Card>
           ))}
         </div>
