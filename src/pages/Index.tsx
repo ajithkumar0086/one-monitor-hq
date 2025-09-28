@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { Features } from "@/components/Features";
+import { LifetimeDeal } from "@/components/LifetimeDeal";
 import { Pricing } from "@/components/Pricing";
 import { Footer } from "@/components/Footer";
 
@@ -69,6 +70,7 @@ const Index = () => {
         <section id="features">
           <Features />
         </section>
+        <LifetimeDeal />
         <section id="pricing">
           <Pricing />
         </section>
