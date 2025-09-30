@@ -41,7 +41,7 @@ export const LifetimeDeal = () => {
             </span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Why pay $19/month forever when you can get complete access to One Monitor for life? 
+            Why pay $19/month forever when you can get complete access to onemonitor.in for life? 
             Save thousands and monitor your team without worrying about subscription costs.
           </p>
         </div>
@@ -122,7 +122,7 @@ export const LifetimeDeal = () => {
             <FloatingElement3D intensity="low" className="relative">
               <img 
                 src={monitoringDashboard} 
-                alt="One Monitor dashboard with real-time analytics and monitoring data"
+                alt="onemonitor.in dashboard with real-time analytics and monitoring data"
                 className="rounded-xl shadow-elevated hover:shadow-glow transition-all duration-500"
               />
             </FloatingElement3D>

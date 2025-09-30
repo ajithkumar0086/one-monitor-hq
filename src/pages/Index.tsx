@@ -20,7 +20,7 @@ const Index = () => {
     const structuredData = {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "One Monitor - Employee Monitor Tool India",
+      "name": "onemonitor.in - Employee Monitor Tool India",
       "url": "https://onemonitor.in",
       "description": "Best employee monitor tool in India. Live screen tracking, real-time employee monitoring, productivity tracking software with live employee tracking, screen monitoring, activity tracking, and comprehensive workforce management for remote and office teams.",
       "applicationCategory": "BusinessApplication",

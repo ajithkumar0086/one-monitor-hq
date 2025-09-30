@@ -23,7 +23,7 @@ export const Hero = () => {
                 <br />Solution
               </h1>
               <p className="text-xl text-muted-foreground lg:text-2xl">
-                Monitor screens, track productivity, analyze web usage, and calculate work hours with One Monitor - the comprehensive employee monitoring tool.
+                Monitor screens, track productivity, analyze web usage, and calculate work hours with onemonitor.in - the comprehensive employee monitoring tool for India.
               </p>
             </div>
             
@@ -59,7 +59,7 @@ export const Hero = () => {
             <div className="relative overflow-hidden rounded-2xl shadow-elevated hover:shadow-glow transition-all duration-700 transform-gpu hover:scale-105 hover:rotate-y-12">
               <img 
                 src={heroImage} 
-                alt="One Monitor Dashboard - Employee monitoring interface showing productivity analytics and screen monitoring" 
+                alt="onemonitor.in Dashboard - Employee monitoring interface showing productivity analytics and screen monitoring" 
                 className="h-auto w-full object-cover transition-transform duration-700 hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/10 to-transparent"></div>

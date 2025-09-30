@@ -11,23 +11,25 @@ export const Footer = () => {
               <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-primary">
                 <Monitor className="h-5 w-5 text-white" />
               </div>
-              <span className="text-xl font-bold">One Monitor</span>
+              <span className="text-xl font-bold">onemonitor.in</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              The complete employee monitoring solution for modern businesses. Boost productivity while maintaining trust.
+              The complete employee monitoring solution for modern businesses in India. Boost productivity while maintaining trust.
             </p>
             <div className="flex flex-col gap-2 text-sm text-muted-foreground">
               <div className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
-                <span>support@onemonitor.com</span>
+                <a href="mailto:sales@onemonitor.in" className="hover:text-foreground transition-colors">
+                  sales@onemonitor.in
+                </a>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="h-4 w-4" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 (800) 123-4567</span>
               </div>
               <div className="flex items-center gap-2">
                 <MapPin className="h-4 w-4" />
-                <span>San Francisco, CA</span>
+                <span>India</span>
               </div>
             </div>
           </div>
@@ -92,7 +94,7 @@ export const Footer = () => {
 
         <div className="border-t mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2024 One Monitor. All rights reserved.
+            © 2024 onemonitor.in. All rights reserved.
           </p>
           <div className="flex items-center gap-4 text-sm text-muted-foreground">
             <span>GDPR Compliant</span>

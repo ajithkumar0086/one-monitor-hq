@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 const plan = {
-  name: "One Monitor Enterprise",
+  name: "onemonitor.in Enterprise",
   description: "Complete employee monitoring solution tailored to your business needs",
   features: [
     "Real-time screen monitoring",

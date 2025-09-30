@@ -21,7 +21,7 @@ export const Header = () => {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-primary">
               <Monitor className="h-5 w-5 text-white" />
             </div>
-            <span className="text-xl font-bold">One Monitor</span>
+            <span className="text-xl font-bold">onemonitor.in</span>
           </div>
 
           {/* Desktop Navigation */}
