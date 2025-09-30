@@ -9,20 +9,20 @@ import { Footer } from "@/components/Footer";
 const Index = () => {
   useEffect(() => {
     // SEO metadata
-    document.title = "One Monitor - Live Employee Screen Monitoring & Productivity Tracking Software | onemonitor.in";
+    document.title = "Employee Monitor Tool India | Live Screen Tracking & Employee Monitoring Software - onemonitor.in";
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Advanced employee monitoring tool with live screen tracking, real-time productivity monitoring, website usage analytics, idle time tracking, and attendance management. Perfect for remote teams and office productivity monitoring.');
+      metaDescription.setAttribute('content', 'Best employee monitor tool in India. Live screen tracking, real-time employee monitoring, productivity tracking software for remote teams. Track employee activity, monitor screens live, analyze productivity with onemonitor.in - #1 employee monitoring solution.');
     }
 
     // Add structured data for SEO
     const structuredData = {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
-      "name": "One Monitor",
+      "name": "One Monitor - Employee Monitor Tool India",
       "url": "https://onemonitor.in",
-      "description": "Live employee screen monitoring and productivity tracking software with real-time monitoring, website usage analytics, idle time tracking, and attendance management",
+      "description": "Best employee monitor tool in India. Live screen tracking, real-time employee monitoring, productivity tracking software with live employee tracking, screen monitoring, activity tracking, and comprehensive workforce management for remote and office teams.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Windows, macOS, Linux",
       "aggregateRating": {
@@ -37,15 +37,31 @@ const Index = () => {
         "availability": "https://schema.org/InStock"
       },
       "featureList": [
-        "Live screen monitoring",
-        "Real-time employee monitoring",
-        "Productivity tracking and analytics",
-        "Website usage monitoring",
-        "Idle time tracking",
-        "Attendance management",
-        "Activity monitoring",
-        "Screenshot capture"
-      ]
+        "Live screen monitoring and tracking",
+        "Real-time employee monitoring system",
+        "Employee productivity tracking software",
+        "Live employee screen view and capture",
+        "Website and application usage monitoring",
+        "Idle time detection and tracking",
+        "Attendance management system",
+        "Activity monitoring and screenshots",
+        "Remote employee tracking",
+        "Work from home monitoring",
+        "Computer monitoring software",
+        "Team productivity analytics",
+        "Desktop monitoring tool",
+        "Employee surveillance system",
+        "Staff monitoring and tracking",
+        "Live system monitoring",
+        "Time and attendance tracking",
+        "Workforce productivity management"
+      ],
+      "areaServed": "IN",
+      "availableLanguage": ["en", "hi"],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses in India, Remote teams, HR managers, Team leaders"
+      }
     };
 
     const script = document.createElement('script');
