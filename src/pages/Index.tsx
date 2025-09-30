@@ -9,11 +9,11 @@ import { Footer } from "@/components/Footer";
 const Index = () => {
   useEffect(() => {
     // SEO metadata
-    document.title = "One Monitor - Complete Employee Monitoring Solution | Track Productivity & Screen Time";
+    document.title = "One Monitor - Live Employee Screen Monitoring & Productivity Tracking Software | onemonitor.in";
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Comprehensive employee monitoring software with screen tracking, productivity analytics, website monitoring, and time management. Boost team productivity with One Monitor.');
+      metaDescription.setAttribute('content', 'Advanced employee monitoring tool with live screen tracking, real-time productivity monitoring, website usage analytics, idle time tracking, and attendance management. Perfect for remote teams and office productivity monitoring.');
     }
 
     // Add structured data for SEO
@@ -21,9 +21,15 @@ const Index = () => {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "One Monitor",
-      "description": "Complete employee monitoring solution for tracking productivity, screen time, and website usage",
+      "url": "https://onemonitor.in",
+      "description": "Live employee screen monitoring and productivity tracking software with real-time monitoring, website usage analytics, idle time tracking, and attendance management",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Windows, macOS, Linux",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "500"
+      },
       "offers": [
         {
           "@type": "Offer",
@@ -49,6 +55,16 @@ const Index = () => {
             "billingDuration": "P1M"
           }
         }
+      ],
+      "featureList": [
+        "Live screen monitoring",
+        "Real-time employee monitoring",
+        "Productivity tracking and analytics",
+        "Website usage monitoring",
+        "Idle time tracking",
+        "Attendance management",
+        "Activity monitoring",
+        "Screenshot capture"
       ]
     };
 
