@@ -30,32 +30,12 @@ const Index = () => {
         "ratingValue": "4.8",
         "ratingCount": "500"
       },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Essential Plan",
-          "price": "9",
-          "priceCurrency": "USD",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "9",
-            "priceCurrency": "USD",
-            "billingDuration": "P1M"
-          }
-        },
-        {
-          "@type": "Offer", 
-          "name": "Professional Plan",
-          "price": "19",
-          "priceCurrency": "USD",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "19",
-            "priceCurrency": "USD",
-            "billingDuration": "P1M"
-          }
-        }
-      ],
+      "offers": {
+        "@type": "Offer",
+        "name": "Enterprise Solution",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
       "featureList": [
         "Live screen monitoring",
         "Real-time employee monitoring",
